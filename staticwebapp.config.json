@@ -2,7 +2,7 @@
   "routes": [
     {
       "route": "/*",
-      "redirect": "https://www.jmerrill.foundation",
+      "redirect": "https://jmerrill.foundation",
       "statusCode": 301
     }
   ]
